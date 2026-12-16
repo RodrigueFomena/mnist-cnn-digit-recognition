@@ -16,7 +16,7 @@ This project builds, trains and evaluates a Convolutional Neural Network (CNN) o
 | **Dataset** | [MNIST](https://en.wikipedia.org/wiki/MNIST_database): 70,000 images (60,000 train, 10,000 test) |
 | **Model** | Custom CNN (2 convolutional blocks + 2 dense layers, about 420,000 parameters) |
 | **Framework** | PyTorch |
-| **Result** | About 99% accuracy on unseen test images (target: at least 98%) |
+| **Result** | 99.05% accuracy on unseen test images (target: at least 98%) |
 | **Training time** | A few minutes on a standard laptop CPU |
 
 ## Motivation
@@ -66,7 +66,7 @@ flowchart LR
 
 ## Results
 
-The model reaches about 99% accuracy on the 10,000 test images it never saw during training, above the 98% target.
+The model reaches **99.05% accuracy** on the 10,000 test images it never saw during training (95 errors), above the 98% target.
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ The model reaches about 99% accuracy on the 10,000 test images it never saw duri
 <td width="50%"><img src="assets/confusion_matrix.png" alt="Confusion matrix"></td>
 </tr>
 <tr>
-<td align="center"><i>Training and validation curves decrease together: no overfitting</i></td>
+<td align="center"><i>Validation loss is lowest at epoch 4 and rises slightly at epoch 5, an early sign of overfitting</i></td>
 <td align="center"><i>Almost all predictions lie on the diagonal</i></td>
 </tr>
 </table>
@@ -156,7 +156,8 @@ mnist-cnn-digit-recognition/
 ## Next steps
 
 - Data augmentation (random rotations and shifts)
-- Batch Normalization and early stopping
+- Early stopping on validation loss (the learning curves show it would stop at epoch 4)
+- Batch Normalization
 - Applying the same pipeline to Fashion-MNIST and CIFAR-10
 - An interactive Streamlit app to draw a digit and get a live prediction
 - Transfer learning on real-world images, such as satellite imagery or surface crack detection
