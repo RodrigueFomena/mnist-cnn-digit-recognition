@@ -97,7 +97,7 @@ Most errors occur on digits that are genuinely ambiguous, such as a 4 with a clo
 
 ### Run in the browser
 
-The notebook can be run without any installation in [Google Colab](https://colab.research.google.com/github/RodrigueFomena/mnist-cnn-digit-recognition/blob/main/notebooks/mnist_cnn_crisp_dm.ipynb). Open the link, then select *Runtime > Run all*.
+The notebook can be run without any installation in [Google Colab](https://colab.research.google.com/github/RodrigueFomena/mnist-cnn-digit-recognition/blob/master/notebooks/mnist_cnn_crisp_dm.ipynb). Open the link, then select *Runtime > Run all*.
 
 ### Run locally
 
